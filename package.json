@@ -1,0 +1,9 @@
+{
+  "name": "bta-dashboards",
+  "private": true,
+  "version": "2.0.0",
+  "description": "BTA Group internal dashboards (static HTML + Vercel basic auth)",
+  "scripts": {
+    "build": "echo 'static site – no build'"
+  }
+}
